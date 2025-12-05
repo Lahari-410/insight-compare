@@ -1,0 +1,5 @@
+[
+  {"id":"c1","text":"Great explanations of graphs and trees.","rating":5,"source":"edX","date":"2025-02-12","verified":true,"helpful":8,"authorAgeDays":120},
+  {"id":"c2","text":"Challenging DP problems but very instructive.","rating":4,"source":"Reddit","date":"2025-01-30","verified":false,"helpful":2,"authorAgeDays":45},
+  {"id":"c3","text":"Some tests were flaky in the assignments.","rating":3,"source":"edX","date":"2024-12-10","verified":false,"helpful":1,"authorAgeDays":10}
+]

@@ -1,0 +1,8 @@
+[
+  {"id":"s1","text":"Clear lessons, great project ideas.","rating":5,"source":"Coursera","date":"2025-03-01","verified":true,"helpful":10,"authorAgeDays":210},
+  {"id":"s2","text":"Too fast-paced for absolute beginners.","rating":3,"source":"Coursera","date":"2025-02-15","verified":false,"helpful":2,"authorAgeDays":40},
+  {"id":"s3","text":"Testing module lacked depth.","rating":3,"source":"YouTube","date":"2025-02-20","verified":false,"helpful":1,"authorAgeDays":50},
+  {"id":"s4","text":"Best React projects I have done so far.","rating":5,"source":"Coursera","date":"2025-03-25","verified":true,"helpful":7,"authorAgeDays":300},
+  {"id":"s5","text":"Instructor responds slowly.","rating":4,"source":"Coursera","date":"2025-04-04","verified":false,"helpful":3,"authorAgeDays":150},
+  {"id":"s6","text":"Course content up-to-date and practical.","rating":5,"source":"YouTube","date":"2025-02-01","verified":true,"helpful":8,"authorAgeDays":400}
+]

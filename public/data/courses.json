@@ -1,0 +1,67 @@
+[
+  {
+    "id": "course-a",
+    "title": "Fullstack Web Development - Beginner to Pro",
+    "provider": "Udemy",
+    "price": 19.99,
+    "durationHours": 80,
+    "difficulty": 2,
+    "lastUpdated": "2024-11-01",
+    "topics": ["web", "frontend", "fullstack"],
+    "modules": [
+      {"title":"Intro","lengthHours":2,"difficulty":1},
+      {"title":"HTML & CSS","lengthHours":10,"difficulty":2},
+      {"title":"JavaScript","lengthHours":20,"difficulty":3},
+      {"title":"React","lengthHours":25,"difficulty":3},
+      {"title":"Node & DB","lengthHours":23,"difficulty":3}
+    ]
+  },
+  {
+    "id": "course-b",
+    "title": "Practical Modern React + Projects",
+    "provider": "Coursera",
+    "price": 59.99,
+    "durationHours": 40,
+    "difficulty": 3,
+    "lastUpdated": "2025-02-10",
+    "topics": ["react", "frontend"],
+    "modules": [
+      {"title":"React Basics","lengthHours":8,"difficulty":2},
+      {"title":"Advanced React","lengthHours":12,"difficulty":4},
+      {"title":"Testing","lengthHours":6,"difficulty":3},
+      {"title":"Projects & Portfolio","lengthHours":14,"difficulty":3}
+    ]
+  },
+  {
+    "id": "course-c",
+    "title": "Data Structures & Algorithms — Hands On",
+    "provider": "edX",
+    "price": 0,
+    "durationHours": 60,
+    "difficulty": 4,
+    "lastUpdated": "2024-09-15",
+    "topics": ["algorithms", "cs", "interview"],
+    "modules": [
+      {"title":"Arrays & Strings","lengthHours":8,"difficulty":3},
+      {"title":"Trees & Graphs","lengthHours":20,"difficulty":5},
+      {"title":"Dynamic Programming","lengthHours":18,"difficulty":5},
+      {"title":"Mock Interviews","lengthHours":14,"difficulty":4}
+    ]
+  },
+  {
+    "id": "course-d",
+    "title": "Machine Learning Practical",
+    "provider": "Udacity",
+    "price": 129.99,
+    "durationHours": 50,
+    "difficulty": 4,
+    "lastUpdated": "2025-03-01",
+    "topics": ["ml", "data", "ai"],
+    "modules": [
+      {"title":"Python for ML","lengthHours":8,"difficulty":2},
+      {"title":"Supervised Learning","lengthHours":18,"difficulty":4},
+      {"title":"Unsupervised Learning","lengthHours":12,"difficulty":4},
+      {"title":"Model Deployment","lengthHours":12,"difficulty":3}
+    ]
+  }
+]

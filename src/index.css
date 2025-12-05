@@ -1,0 +1,83 @@
+/* src/index.css - replace whole file */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens */
+:root{
+  --bg: #f1f7fb;
+  --muted: #64748b;
+  --brand: #06b6d4; /* cyan-400 */
+  --brand-600: #0ea5b7;
+  --accent: #7c3aed; /* purple-ish accent */
+  --card: #ffffff;
+  --glass: rgba(255,255,255,0.75);
+}
+
+/* global */
+html,body,#root { height:100% }
+body{
+  font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #e6f7fb !important; 
+  color: #071033;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+
+/* container */
+.container-max {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* nicer card */
+.card {
+  background: var(--card);
+  border-radius: 0.9rem;
+  padding: 1.1rem;
+  box-shadow: 0 12px 30px rgba(9,30,63,0.06);
+  border: 1px solid rgba(9,30,63,0.04);
+  transition: transform .14s ease, box-shadow .14s ease;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(9,30,63,0.08); }
+
+/* Compare option */
+.option-checked { border-color: var(--brand-600); background: linear-gradient(180deg, rgba(6,182,212,0.06), rgba(6,182,212,0.02)); }
+
+/* badge */
+.badge {
+  display:inline-block;
+  padding: .18rem .5rem;
+  border-radius: 9999px;
+  font-size: .75rem;
+  font-weight:600;
+  color: var(--brand-600);
+  background: rgba(6,182,212,0.12);
+}
+
+/* Risk bar / animated */
+.risk-bar {
+  height: 8px;
+  background: rgba(15,23,42,0.06);
+  border-radius: 999px;
+  overflow:hidden;
+}
+.risk-fill {
+  height: 100%;
+  transition: width 500ms ease, background 300ms ease;
+}
+
+/* subtle helpers */
+.kicker { font-size: .9rem; color: var(--muted); }
+.h1 { font-size: 1.75rem; font-weight:700; color:#071038; }
+
+/* small responsive */
+@media (max-width:640px){
+  .container-max { padding-left:.75rem; padding-right:.75rem; }
+}

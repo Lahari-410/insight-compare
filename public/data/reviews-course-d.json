@@ -1,0 +1,5 @@
+[
+  {"id":"d1","text":"Excellent practical ML projects and deployment steps.","rating":5,"source":"Udacity","date":"2025-03-20","verified":true,"helpful":14,"authorAgeDays":200},
+  {"id":"d2","text":"Good course but assumes some prior stats knowledge.","rating":4,"source":"YouTube","date":"2025-02-11","verified":false,"helpful":3,"authorAgeDays":30},
+  {"id":"d3","text":"A bit pricey but real-world focused.","rating":4,"source":"Twitter","date":"2025-03-01","verified":false,"helpful":2,"authorAgeDays":60}
+]

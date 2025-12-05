@@ -1,0 +1,12 @@
+[
+  {"id":"r1","text":"Loved the hands-on projects, instructor was clear.","rating":5,"source":"Udemy","date":"2025-03-10","verified":true,"helpful":12,"authorAgeDays":400},
+  {"id":"r2","text":"Too many typos in notes, but useful labs.","rating":4,"source":"Udemy","date":"2025-02-01","verified":false,"helpful":3,"authorAgeDays":120},
+  {"id":"r3","text":"Good content but outdated in some sections.","rating":3,"source":"Reddit","date":"2024-12-20","verified":false,"helpful":1,"authorAgeDays":30},
+  {"id":"r4","text":"Great! Great! Great!","rating":5,"source":"Udemy","date":"2025-01-05","verified":false,"helpful":0,"authorAgeDays":14},
+  {"id":"r5","text":"Challenging modules but practical projects helped me get interviews.","rating":5,"source":"YouTube","date":"2025-04-02","verified":true,"helpful":7,"authorAgeDays":800},
+  {"id":"r6","text":"Instructor rarely answers questions in the forum.","rating":2,"source":"Udemy","date":"2025-03-18","verified":false,"helpful":2,"authorAgeDays":60},
+  {"id":"r7","text":"Great content, well-structured projects.","rating":5,"source":"Reddit","date":"2025-01-22","verified":false,"helpful":4,"authorAgeDays":240},
+  {"id":"r8","text":"Not for absolute beginners, needs prior JS knowledge.","rating":3,"source":"YouTube","date":"2024-10-10","verified":true,"helpful":2,"authorAgeDays":300},
+  {"id":"r9","text":"Excellent course, highly recommend.","rating":5,"source":"Udemy","date":"2025-02-14","verified":true,"helpful":15,"authorAgeDays":500},
+  {"id":"r10","text":"Content outdated in REST API section.","rating":2,"source":"Reddit","date":"2024-11-30","verified":false,"helpful":1,"authorAgeDays":20}
+]
